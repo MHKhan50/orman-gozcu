@@ -53,6 +53,8 @@ Top-10% capture: share of next-day fire cells among each day's 37 highest-risk c
 
 All models were calibrated on 2020 with isotonic regression (ECE 0.010-0.022). Full tables, per-year results and the chart are in `results/`. Detections include agricultural burning, so these are vegetation-fire detections, not forest fires only; see `docs/LIMITATIONS.md`.
 
+![Next-day fire risk](results/next_day_risk.png)
+
 ## Run it
 
 Python 3.9 or newer.
