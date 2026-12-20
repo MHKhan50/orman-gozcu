@@ -91,3 +91,9 @@ docs/         protocol, limitations, sources
 ## Licence and citation
 
 Code: MIT. FIRMS and ERA5 data keep their own terms and are downloaded at run time, not stored here. See `CITATION.cff`.
+
+## Authors
+
+**Muzammal Hussain**
+
+Software engineer, data scientist and AI researcher based in Glasgow, United Kingdom (ORCID: [0009-0001-2570-5686](https://orcid.org/0009-0001-2570-5686)).
